@@ -33,7 +33,7 @@ Amazon Website Clone
 
 ## 📷 Preview
 
-![Amazon Homepage](amazon-hompage.png)
+![Amazon Homepage](amazon-homepage.png)
 
 ## 👩‍💻 Author
 
